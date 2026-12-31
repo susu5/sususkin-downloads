@@ -2,16 +2,20 @@
 
 给 **Codex、WorkBuddy 和豆包** 换上喜欢的背景。你可以从 8 套内置主题开始，或用自己的图片调整背景强度和配色，把常用搭配保存到「我的主题」。
 
-**[下载 1.1.0.10 完整安装包 · Windows x64](https://github.com/susu5/sususkin-downloads/releases/download/v1.1.0.10/sususkin-1.1.0.10-x64.msi)**　｜　[查看本版发布说明](https://github.com/susu5/sususkin-downloads/releases/tag/v1.1.0.10)　｜　[历史版本](https://github.com/susu5/sususkin-downloads/releases)
+**[下载 1.1.0.11 完整安装包 · Windows x64](https://github.com/susu5/sususkin-downloads/releases/download/v1.1.0.11/sususkin-1.1.0.11-x64.msi)**　｜　[查看本版发布说明](https://github.com/susu5/sususkin-downloads/releases/tag/v1.1.0.11)　｜　[历史版本](https://github.com/susu5/sususkin-downloads/releases)
 
 > **升级前请留意**  
-> 1.1.0.10 为三端版，已移除微信换肤。旧版功能说明保留在 [1.0.53.0 图文介绍](https://github.com/susu5/sususkin-downloads/blob/v1.0.53.0/README.md) 中。
+> 1.1.0.11 为三端版，已移除微信换肤。旧版功能说明保留在 [1.0.53.0 图文介绍](https://github.com/susu5/sususkin-downloads/blob/v1.0.53.0/README.md) 中。
 
 ## 这次更新
 
-- **Codex** 直接换肤时不再二次确认。需要重启时才会询问，取消后保持原样。
-- **WorkBuddy** 修复助理侧栏操作区、窗口按钮和资料库表头的白底，改善资料列表在深色图片上的可读性。
-- **豆包** 修复在工作台页面因没有聊天输入框而误报登录失败的问题。已连接的独立窗口可以继续使用，窗口被遮挡时会等待复核。
+- 修复点击「保存并安装」后，确认框可能迟迟不出现的问题。弹窗背景加载超时后仍能继续确认。
+- 确认前显示「等待确认」，确认后再保存草稿。取消后可以重新操作，关闭更新窗口会撤销待显示的确认框。
+- 安装前重新校验下载包。如果工作台仍有未保存的更改，会暂停安装。
+
+**从旧版本升级**　旧版如果卡在「正在保存」，请先保存工作并退出 sususkin，再下载本页的完整 MSI 覆盖安装，无需先卸载。修复从 1.1.0.11 开始生效。
+
+开启「自动检查更新」后，工作台会定期查询[签名更新清单](https://github.com/susu5/sususkin-downloads/releases/latest/download/latest.json)，发现新版本后在后台下载。安装前仍需你确认。
 
 ## 选一张图，试试不同的背景强度
 
@@ -34,21 +38,21 @@
 
 | 项目 | 内容 |
 | --- | --- |
-| 文件 | `sususkin-1.1.0.10-x64.msi` |
+| 文件 | `sususkin-1.1.0.11-x64.msi` |
 | 系统 | Windows x64 |
-| 大小 | 121,692,838 字节，约 116.1 MiB |
+| 大小 | 121,676,454 字节，约 116.0 MiB |
 | Windows 代码签名 | 未签名 |
 
 在安装包所在文件夹打开 PowerShell，运行以下命令。
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath .\sususkin-1.1.0.10-x64.msi
+Get-FileHash -Algorithm SHA256 -LiteralPath .\sususkin-1.1.0.11-x64.msi
 ```
 
 请将输出的 Hash 与下方 SHA-256 逐位核对。
 
 ```text
-079F682F97122238E491B08F960075CFAEB5BEE0811A35C4C44B779CB1E78BED
+37E9D9FF919A994798960DBF8A6BB2079796DCA03E23689460519BE2DC2504C3
 ```
 
 若校验值不同或安全软件发出警告，请暂停安装，核对下载来源和防护记录。请保持安全防护开启。
